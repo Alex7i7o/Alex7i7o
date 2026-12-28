@@ -4,10 +4,10 @@
 
 ### Full Stack & Applied AI Developer · React & TypeScript · Python (Django) · PostgreSQL · LangGraph
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-alex.fireseed.tech-DAAF6C?style=for-the-badge&logo=vercel&logoColor=14071E)](https://alex.fireseed.tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-alex7i7o-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alex7i7o/)
-[![npm](https://img.shields.io/badge/npm-fireseed--ui-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/fireseed-ui)
-[![En Vivo](https://img.shields.io/badge/Producci%C3%B3n-Violett%20Pilates-241142?style=for-the-badge&logo=googlechrome&logoColor=DAAF6C)](https://violett.com.ar/pilates)
+[![Portfolio](https://img.shields.io/badge/Portfolio-alex.fireseed.tech-DAAF6C?style=flat&labelColor=14071E)](https://alex.fireseed.tech)&nbsp;
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alex7i7o-241142?style=flat&labelColor=14071E)](https://www.linkedin.com/in/alex7i7o/)&nbsp;
+[![npm](https://img.shields.io/badge/npm-fireseed--ui-241142?style=flat&labelColor=14071E)](https://www.npmjs.com/package/fireseed-ui)&nbsp;
+[![En Vivo](https://img.shields.io/badge/En%20Vivo-Violett%20Pilates-241142?style=flat&labelColor=14071E)](https://violett.com.ar/pilates)
 
 </div>
 
