@@ -27,7 +27,7 @@ Me enfoco en llevar productos completos a producción: interfaces responsive acc
 | :--- | :--- | :--- | :--- | :--- |
 | **[fireseed-ui](https://github.com/Alex7i7o/fireseed-ui)** | Open Source (npm) | React 19, TypeScript, Tailwind v4, Framer Motion, Vitest | **43 componentes UI** accesibles (WAI-ARIA), tokens semánticos y **240 tests** publicados en npm | [Docs](https://fireseed.tech/ui) · [npm](https://www.npmjs.com/package/fireseed-ui) |
 | **Violett Pilates** | Producción en vivo | React PWA, Django REST, PostgreSQL, LangGraph, WhatsApp API, Docker | Plataforma de turnos + **5 agentes IA** operando 24/7 (**+440 chats/mes**, **+36 hs/mes ahorradas**, **100% autogestión**) | [Sitio en Vivo](https://violett.com.ar/pilates) · [Caso Técnico](https://alex.fireseed.tech/violett) |
-| **FireSeed Engine** | Core Modular SaaS | Python, Django REST, React, Microkernel, LangGraph, Docker | Base modular por plugins configurable (`client-config.json`) con transacciones ACID y fallback multimodelo (Gemini → Groq) | [Arquitectura](https://alex.fireseed.tech/engine) |
+| **[fireseed-booking-core](https://github.com/Alex7i7o/fireseed-booking-core)** | Core Modular SaaS | Python, Django REST, React, Microkernel, LangGraph, Docker | Base modular por plugins configurable (`client-config.json`) con transacciones ACID y fallback multimodelo (Gemini → Groq) | [Arquitectura](https://alex.fireseed.tech/engine) |
 
 ---
 
